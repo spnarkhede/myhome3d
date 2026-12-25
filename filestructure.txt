@@ -1,0 +1,180 @@
+|-- .gitignore
+|-- .nojekyll
+|-- app.css
+|-- app.js
+|-- checklist.html
+|-- documents.html
+|-- drawings
+    |-- study-desk.pdf
+|-- fonts
+    |-- anek-latin.woff2
+    |-- LICENSE.txt
+|-- home
+    |-- index.html
+|-- img
+    |-- bed0.webp
+    |-- bed1.webp
+    |-- corner0.webp
+    |-- corner1.webp
+    |-- desk-sheet.webp
+    |-- desk0.webp
+    |-- desk1.webp
+    |-- family_day.webp
+    |-- family_eve.webp
+    |-- lounge-options.webp
+    |-- lux_day.webp
+    |-- lux_eve.webp
+    |-- out.webp
+    |-- r1.webp
+    |-- r10.webp
+    |-- r11.webp
+    |-- r12.webp
+    |-- r13.webp
+    |-- r14.webp
+    |-- r16.webp
+    |-- r18.webp
+    |-- r19.webp
+    |-- r20.webp
+    |-- r22.webp
+    |-- r23.webp
+    |-- r24.webp
+    |-- r3.webp
+    |-- r5.webp
+    |-- r6.webp
+    |-- r7.webp
+    |-- r9.webp
+    |-- scandi_day.webp
+    |-- scandi_eve.webp
+    |-- ward0.webp
+    |-- ward1.webp
+    |-- wash0.webp
+    |-- wash1.webp
+|-- index.html
+|-- questions.html
+|-- README.md
+|-- record.html
+|-- robots.txt
+|-- rooms
+    |-- e1.html
+    |-- e2.html
+    |-- gr1.html
+    |-- gr1b.html
+    |-- gr2.html
+    |-- gr2b.html
+    |-- h1.html
+    |-- h1b.html
+    |-- h2.html
+    |-- h2b.html
+    |-- k.html
+    |-- l1.html
+    |-- l2.html
+    |-- mb1.html
+    |-- mb1t.html
+    |-- mb2.html
+    |-- mb2t.html
+    |-- mb3.html
+    |-- mb3t.html
+    |-- mb4.html
+    |-- mb4t.html
+    |-- t1.html
+    |-- t2.html
+    |-- w.html
+|-- rooms.html
+|-- vercel.json
+|-- walls
+    |-- e1-a.webp
+    |-- e1-b.webp
+    |-- e1-c.webp
+    |-- e1-d.webp
+    |-- e2-a.webp
+    |-- e2-b.webp
+    |-- e2-c.webp
+    |-- e2-d.webp
+    |-- gr1-a.webp
+    |-- gr1-b.webp
+    |-- gr1-c.webp
+    |-- gr1-d.webp
+    |-- gr1b-a.webp
+    |-- gr1b-b.webp
+    |-- gr1b-c.webp
+    |-- gr1b-d.webp
+    |-- gr2-a.webp
+    |-- gr2-b.webp
+    |-- gr2-c.webp
+    |-- gr2-d.webp
+    |-- gr2b-a.webp
+    |-- gr2b-b.webp
+    |-- gr2b-c.webp
+    |-- gr2b-d.webp
+    |-- h1-a.webp
+    |-- h1-b.webp
+    |-- h1-c.webp
+    |-- h1-d.webp
+    |-- h1b-a.webp
+    |-- h1b-b.webp
+    |-- h1b-c.webp
+    |-- h1b-d.webp
+    |-- h2-a.webp
+    |-- h2-b.webp
+    |-- h2-c.webp
+    |-- h2-d.webp
+    |-- h2b-a.webp
+    |-- h2b-b.webp
+    |-- h2b-c.webp
+    |-- h2b-d.webp
+    |-- k-a.webp
+    |-- k-b.webp
+    |-- k-c.webp
+    |-- k-d.webp
+    |-- l1-a.webp
+    |-- l1-b.webp
+    |-- l1-c.webp
+    |-- l1-d.webp
+    |-- l2-a.webp
+    |-- l2-b.webp
+    |-- l2-c.webp
+    |-- l2-d.webp
+    |-- mb1-a.webp
+    |-- mb1-b.webp
+    |-- mb1-c.webp
+    |-- mb1-d.webp
+    |-- mb1t-a.webp
+    |-- mb1t-b.webp
+    |-- mb1t-c.webp
+    |-- mb1t-d.webp
+    |-- mb2-a.webp
+    |-- mb2-b.webp
+    |-- mb2-c.webp
+    |-- mb2-d.webp
+    |-- mb2t-a.webp
+    |-- mb2t-b.webp
+    |-- mb2t-c.webp
+    |-- mb2t-d.webp
+    |-- mb3-a.webp
+    |-- mb3-b.webp
+    |-- mb3-c.webp
+    |-- mb3-d.webp
+    |-- mb3t-a.webp
+    |-- mb3t-b.webp
+    |-- mb3t-c.webp
+    |-- mb3t-d.webp
+    |-- mb4-a.webp
+    |-- mb4-b.webp
+    |-- mb4-c.webp
+    |-- mb4-d.webp
+    |-- mb4t-a.webp
+    |-- mb4t-b.webp
+    |-- mb4t-c.webp
+    |-- mb4t-d.webp
+    |-- t1-a.webp
+    |-- t1-b.webp
+    |-- t1-c.webp
+    |-- t1-d.webp
+    |-- t2-a.webp
+    |-- t2-b.webp
+    |-- t2-c.webp
+    |-- t2-d.webp
+    |-- w-a.webp
+    |-- w-b.webp
+    |-- w-c.webp
+    |-- w-d.webp
