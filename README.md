@@ -2,7 +2,7 @@
 
 A static website for GitHub Pages or Vercel. No build step, no server code.
 
-This version has no address, flat numbers or first names, and no security, network or wiring details. Do not add the quotation PDFs or `house-3d.html` to this repository.
+The 3D walkthrough is the landing page. Review address and other personal details before publishing. Do not add the quotation PDFs or `house-3d.html` to this repository.
 
 ## GitHub Pages
 
@@ -30,7 +30,8 @@ GitHub does not show hidden files on a Mac or Windows PC while you drag. If `.no
 
 | Path | Content |
 | --- | --- |
-| `index.html` | Start page |
+| `index.html` | Updated 3D walkthrough landing page |
+| `detail-old.html` | Previous detailed start page |
 | `rooms.html`, `rooms/` | 24 rooms: picture, plan, walls, wishes, checklist, questions |
 | `checklist.html` | All items with decision, price and total. Export as CSV |
 | `questions.html` | All questions with your answers |
